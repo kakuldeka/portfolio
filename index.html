@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Character encoding and mobile viewport setup -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Page title shown in the browser tab -->
+  <title>Kakul Deka — Portfolio</title>
+
+  <!-- Link to our separate CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Subtle dot pattern behind the page -->
+  <div class="bg-dots" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       TOP NAVIGATION BAR
+       ========================================================= -->
+  <header class="topbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">kakul<span class="accent">.deka</span></a>
+
+      <!-- Desktop navigation links -->
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="mailto:kakuldeka008@gmail.com" class="btn btn-outline nav-cta">Say hello ↗</a>
+
+      <!-- Mobile-only menu using pure HTML & CSS (no JavaScript needed) -->
+      <details class="mobile-menu">
+        <summary class="btn btn-outline">Menu</summary>
+        <div class="mobile-dropdown">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#contact">Contact</a>
+          <a href="mailto:kakuldeka008@gmail.com" class="mobile-cta">Say hello ↗</a>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =========================================================
+         HERO SECTION
+         ========================================================= -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+
+        <!-- Left column: headline, bio, and action buttons -->
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Building &amp; learning in 2026
+          </div>
+
+          <h1>Kakul Deka</h1>
+
+          <p class="hero-role">Developer &amp; AI Explorer</p>
+
+          <p class="hero-bio">
+            I like taking things apart to see how they work — from interactive LLM tokenization and 3D embedding demos on the web to hands-on command-line media workflows.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">See my work ↓</a>
+            <a href="mailto:kakuldeka008@gmail.com" class="btn btn-outline">Email me ↗</a>
+          </div>
+
+          <div class="social-row">
+            <a href="https://github.com/kakuldeka" target="_blank" rel="noopener noreferrer">github.com/kakuldeka ↗</a>
+            <a href="https://www.linkedin.com/in/kakul-deka-33aaa93bb/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="mailto:kakuldeka008@gmail.com">kakuldeka008@gmail.com ↗</a>
+          </div>
+        </div>
+
+        <!-- Right column: developer profile card -->
+        <aside class="hero-card" aria-label="Quick profile summary">
+          <div class="card-bar">
+            <span class="bar-dots" aria-hidden="true">
+              <i></i><i></i><i></i>
+            </span>
+            <span class="bar-title">profile.txt</span>
+          </div>
+
+          <div class="card-body">
+            <p class="mono-line"><span class="key">name:</span> Kakul Deka</p>
+            <p class="mono-line"><span class="key">focus:</span> AI / LLMs, Web, CLI</p>
+            <p class="mono-line"><span class="key">github:</span> @kakuldeka</p>
+            <p class="mono-line"><span class="key">email:</span> kakuldeka008@gmail.com</p>
+
+            <div class="card-divider"></div>
+
+            <p class="card-note">
+              Currently experimenting with how language models represent meaning and sharpening core terminal &amp; web skills.
+            </p>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT SECTION
+         ========================================================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">01 · About</span>
+          <h2>A bit about me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="panel">
+            <p>
+              I'm Kakul Deka, a curious builder exploring Artificial Intelligence, web interfaces, and developer tools.
+              Whether I'm visualizing how an LLM breaks words into subword tokens or debugging <code>ffmpeg</code> flags in the terminal, I learn fastest by testing ideas directly and figuring out why things break.
+            </p>
+          </div>
+
+          <div class="panel fact-panel">
+            <span class="fact-label">Approach</span>
+            <h3>Learn by building</h3>
+            <p class="muted">
+              Read the docs, test small commands, break things on purpose, and turn experiments into clear projects.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SKILLS & TOOLS SECTION
+         ========================================================= -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">02 · Skills</span>
+          <h2>What I work with</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="panel skill-box">
+            <h3>Web Foundations</h3>
+            <p class="muted">Structuring clean, responsive pages with HTML and CSS.</p>
+          </div>
+
+          <div class="panel skill-box">
+            <h3>AI &amp; LLM Concepts</h3>
+            <p class="muted">Exploring tokenization, subwords, and 3D text embeddings.</p>
+          </div>
+
+          <div class="panel skill-box">
+            <h3>Command-Line Tools</h3>
+            <p class="muted">Working with Terminal, Git, FFmpeg, and qrencode.</p>
+          </div>
+        </div>
+
+        <div class="tools-wrap">
+          <span class="tools-label">Tools:</span>
+          <div class="chips">
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+            <span class="chip">Python</span>
+            <span class="chip">Git &amp; GitHub</span>
+            <span class="chip">Vercel</span>
+            <span class="chip">Groq API</span>
+            <span class="chip">FFmpeg</span>
+            <span class="chip">qrencode</span>
+            <span class="chip">Plotly.js</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROJECTS SECTION
+         ========================================================= -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">03 · Projects</span>
+          <h2>Selected work</h2>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <article class="panel project-card">
+            <div class="project-top">
+              <span class="project-badge badge-live">Live Web App</span>
+              <span class="project-index">01</span>
+            </div>
+
+            <h3>LLM Pipeline Explorer</h3>
+            <p class="project-desc">
+              An interactive visual tool demonstrating how language models tokenize sentences (including subword fallback for unknown words) and plot spelling-based vs. meaning-based embeddings in 3D.
+            </p>
+
+            <div class="project-stack">
+              <span>Vercel</span>
+              <span>Plotly.js</span>
+              <span>ONNX</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://llm-pipeline-red.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+                Open live project ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="panel project-card">
+            <div class="project-top">
+              <span class="project-badge badge-live">Live Web App</span>
+              <span class="project-index">02</span>
+            </div>
+
+            <h3>LLM Playground</h3>
+            <p class="project-desc">
+              A single-file Groq LLM testing workbench with controls for temperature, max tokens, stop sequences, live prompt-technique detection (few-shot, CoT), and streaming speed/token metrics.
+            </p>
+
+            <div class="project-stack">
+              <span>Web App</span>
+              <span>Groq API</span>
+              <span>Vercel</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://llm-playground-3isi.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+                Open live app ↗
+              </a>
+              <a href="https://github.com/kakuldeka/llm-playground" target="_blank" rel="noopener noreferrer" class="project-link project-link-secondary">
+                GitHub ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="panel project-card">
+            <div class="project-top">
+              <span class="project-badge badge-repo">GitHub Repository</span>
+              <span class="project-index">03</span>
+            </div>
+
+            <h3>Digital Detective</h3>
+            <p class="project-desc">
+              A 9-mission CS foundations &amp; systems lab covering terminal workflows, OS internals, DNS/networking, Git branching &amp; PRs, plus a Python decimal-to-binary/hex converter (<code>number_converter.py</code>).
+            </p>
+
+            <div class="project-stack">
+              <span>Python</span>
+              <span>Git &amp; CLI</span>
+              <span>Networking</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://github.com/kakuldeka/digital-detective-8017" target="_blank" rel="noopener noreferrer" class="project-link">
+                View repository ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="panel project-card">
+            <div class="project-top">
+              <span class="project-badge badge-repo">GitHub Repository</span>
+              <span class="project-index">04</span>
+            </div>
+
+            <h3>Worksheet 13a — CLI Media &amp; QR Lab</h3>
+            <p class="project-desc">
+              Hands-on command-line documentation and media experiments with <code>ffmpeg</code> (frame extraction, scaling, GIF conversion) and <code>qrencode</code>, capturing commands tested, errors hit, and fixes.
+            </p>
+
+            <div class="project-stack">
+              <span>FFmpeg</span>
+              <span>qrencode</span>
+              <span>Markdown</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://github.com/kakuldeka/worksheet_13a" target="_blank" rel="noopener noreferrer" class="project-link">
+                View repository ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="panel project-card">
+            <div class="project-top">
+              <span class="project-badge badge-repo">GitHub Repository</span>
+              <span class="project-index">05</span>
+            </div>
+
+            <h3>Worksheet 12 — macOS Log Analyzer</h3>
+            <p class="project-desc">
+              A Python CLI script (<code>summary.py</code>) for macOS log analysis that reads log files, counts total lines, and surfaces the top 5 most frequent entries using <code>collections.Counter</code>.
+            </p>
+
+            <div class="project-stack">
+              <span>Python</span>
+              <span>CLI</span>
+              <span>Log Analysis</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://github.com/kakuldeka/worksheet-12" target="_blank" rel="noopener noreferrer" class="project-link">
+                View repository ↗
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ACHIEVEMENTS SECTION
+         ========================================================= -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">04 · Achievements</span>
+          <h2>Competitive programming</h2>
+        </div>
+
+        <article class="panel achievement-card">
+          <div class="achievement-top">
+            <span class="project-badge badge-live">Certificate of Participation</span>
+            <span class="achievement-date">Oct 3, 2026</span>
+          </div>
+
+          <h3>ICPC Asia West Online Round 2026 — Amritapuri Region</h3>
+          <p class="muted">
+            Participated in the ICPC Asia West Online Round (Amritapuri Multisite, Amrita Vishwa Vidyapeetham), tackling algorithmic problem-solving under contest conditions.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT SECTION
+         ========================================================= -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="panel contact-panel">
+          <div>
+            <span class="section-tag">05 · Contact</span>
+            <h2>Get in touch</h2>
+            <p class="muted">
+              Have a question, idea, or feedback on my projects? Drop me an email anytime.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a href="mailto:kakuldeka008@gmail.com" class="btn btn-primary">kakuldeka008@gmail.com ↗</a>
+            <a href="https://github.com/kakuldeka" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/kakul-deka-33aaa93bb/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Kakul Deka</span>
+      <span>Built with HTML &amp; CSS</span>
+    </div>
+  </footer>
+
+</body>
+</html>
